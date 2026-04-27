@@ -36,7 +36,8 @@ extern "C" {
 
 /* Exported types ------------------------------------------------------------*/
 /* USER CODE BEGIN ET */
-extern uint16_t pwmData[(24*8)+ 100];
+//extern uint16_t pwmData[(24*8)+ 100];
+//extern uint8_t Flag_ChangeColorHandle_u8 ;
 /* USER CODE END ET */
 
 /* Exported constants --------------------------------------------------------*/
@@ -57,6 +58,12 @@ void Error_Handler(void);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
+#define BT_ENABLE_LED_Pin GPIO_PIN_8
+#define BT_ENABLE_LED_GPIO_Port GPIOA
+#define BT_ENABLE_LED_EXTI_IRQn EXTI8_IRQn
+#define BT_CHANGECOLOR_LED_Pin GPIO_PIN_13
+#define BT_CHANGECOLOR_LED_GPIO_Port GPIOA
+#define BT_CHANGECOLOR_LED_EXTI_IRQn EXTI13_IRQn
 
 /* USER CODE BEGIN Private defines */
 

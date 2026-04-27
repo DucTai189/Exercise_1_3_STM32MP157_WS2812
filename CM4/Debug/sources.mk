@@ -25,7 +25,9 @@ SUBDIRS := \
 Common/System \
 Core/Src \
 Core/Startup \
+Core/ThreadSafe \
 Drivers/STM32MP1xx_HAL_Driver \
+Middlewares/Third_Party/FreeRTOS \
 Middlewares/Third_Party/OpenAMP \
 OPENAMP \
 
